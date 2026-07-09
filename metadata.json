@@ -1,0 +1,6 @@
+{
+  "name": "DugsiPlus School Management System",
+  "description": "A comprehensive, responsive School Management System with User, Student, Teacher, Attendance, and Class/Subject management modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
